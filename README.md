@@ -1,8 +1,8 @@
 # Estuary JP
 
-A fork of Kodi's default [Estuary](https://github.com/xbmc/skin.estuary) skin with [Source Han Sans JP](https://github.com/adobe-fonts/source-han-sans) baked in, providing a stylish Japanese-enabled font with full accent support for a multilingual experience. All seven font weights are available for customization directly from Kodi's font picker.
+A fork of Kodi's default [Estuary](https://github.com/xbmc/xbmc/tree/master/addons/skin.estuary) skin with [Source Han Sans JP](https://github.com/adobe-fonts/source-han-sans) baked in, providing a stylish Japanese-enabled font with full accent support for a multilingual experience. All seven font weights are available for customization directly from Kodi's font picker.
 
-Kodi のデフォルトスキン [Estuary](https://github.com/xbmc/skin.estuary) のフォークです。[源ノ角ゴシック（Source Han Sans JP）](https://github.com/adobe-fonts/source-han-sans)を組み込み、日本語および多言語のアクセント記号を美しく表示します。7つのフォントウェイトからお好みのスタイルをKodiのフォント設定で選択できます。
+Kodi のデフォルトスキン [Estuary](https://github.com/xbmc/xbmc/tree/master/addons/skin.estuary) のフォークです。[源ノ角ゴシック（Source Han Sans JP）](https://github.com/adobe-fonts/source-han-sans)を組み込み、日本語および多言語のアクセント記号を美しく表示します。7つのフォントウェイトからお好みのスタイルをKodiのフォント設定で選択できます。
 
 ## Font weights / フォントウェイト
 
