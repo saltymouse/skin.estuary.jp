@@ -20,15 +20,52 @@ Available under **Settings → Interface → Skin → Fonts**:
 
 ## Installation
 
-1. Download `skin.estuary.jp-4.0.0.zip` from the [latest release](../../releases/latest).
+1. Download the zip from the [latest release](../../releases/latest).
 2. In Kodi: **Settings → Add-ons → Install from zip file**, select the downloaded zip.
 3. Go to **Settings → Interface → Skin**, select **Estuary JP**.
 
 ## インストール
 
-1. [最新リリース](../../releases/latest)から `skin.estuary.jp-4.0.0.zip` をダウンロードします。
+1. [最新リリース](../../releases/latest)からzipファイルをダウンロードします。
 2. Kodi で **設定 → アドオン → zipファイルからインストール** を選択し、ダウンロードしたzipを指定します。
 3. **設定 → インターフェース → スキン** で **Estuary JP** を選択します。
+
+## Syncing with upstream Estuary
+
+This fork tracks Kodi's built-in [Estuary skin](https://github.com/xbmc/xbmc/tree/master/addons/skin.estuary). The JP-specific diff is intentionally small (Font.xml + language strings + addon.xml identity) so that rebasing on a new Kodi release is low-friction.
+
+### What's different from upstream
+
+| File | Change |
+|------|--------|
+| `xml/Font.xml` | 6 Source Han Sans JP fontsets appended after the default Arial entry |
+| `language/resource.language.en_gb/strings.po` | 7 font name strings added (#31616–#31622) |
+| `language/resource.language.ja_jp/strings.po` | Japanese translations for those 7 strings |
+| `addon.xml` | `id`, `version`, `name`, `provider-name` changed for this fork |
+
+**Skin string ID rule:** all skin-specific strings must use IDs in the range **31000–31999**. Kodi's `IsSkinStringId()` hard-codes this range; anything outside it is looked up in Kodi's core strings instead of the skin's language files and will render blank.
+
+### Syncing to a new Kodi release
+
+```bash
+# One-time setup: add upstream Estuary as a remote
+git remote add upstream-estuary https://github.com/xbmc/xbmc.git
+git fetch upstream-estuary --no-tags
+
+# When a new Kodi version ships, pull just the Estuary subtree
+git fetch upstream-estuary
+git checkout main
+
+# Merge upstream Estuary changes (addons/skin.estuary/ subtree only)
+git merge -s subtree upstream-estuary/master --allow-unrelated-histories \
+  --subtree=addons/skin.estuary
+```
+
+> **Tip:** If the subtree merge is too noisy, `git diff upstream-estuary/master:addons/skin.estuary/xml/ xml/` shows exactly what changed upstream. Manually apply anything relevant and commit it.
+
+After merging:
+1. Check if upstream bumped the `xbmc.gui` version in its `addon.xml` — update `<import addon="xbmc.gui" version="..."/>` if needed, keeping it at the **lowest** version that covers required features so the skin works on the current and previous Kodi release.
+2. Run a quick smoke-test: install the skin in Kodi, open **Settings → Interface → Skin → Fonts**, confirm all 8 font entries have labels.
 
 ## Credits / クレジット
 

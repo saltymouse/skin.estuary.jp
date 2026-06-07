@@ -249,7 +249,7 @@ msgctxt "#31053"
 msgid "Arial based"
 msgstr "Arialベース"
 
-msgctxt "#32000"
+msgctxt "#31616"
 msgid "Source Han Sans JP Light"
 msgstr "源ノ角ゴシック JP Light"
 
@@ -815,27 +815,27 @@ msgctxt "#31615"
 msgid "Subtitle language"
 msgstr ""
 
-msgctxt "#32001"
+msgctxt "#31617"
 msgid "Source Han Sans JP ExtraLight"
 msgstr "源ノ角ゴシック JP ExtraLight"
 
-msgctxt "#32002"
+msgctxt "#31618"
 msgid "Source Han Sans JP Normal"
 msgstr "源ノ角ゴシック JP Normal"
 
-msgctxt "#32003"
+msgctxt "#31619"
 msgid "Source Han Sans JP Regular"
 msgstr "源ノ角ゴシック JP Regular"
 
-msgctxt "#32004"
+msgctxt "#31620"
 msgid "Source Han Sans JP Medium"
 msgstr "源ノ角ゴシック JP Medium"
 
-msgctxt "#32005"
+msgctxt "#31621"
 msgid "Source Han Sans JP Bold"
 msgstr "源ノ角ゴシック JP Bold"
 
-msgctxt "#32006"
+msgctxt "#31622"
 msgid "Source Han Sans JP Heavy"
 msgstr "源ノ角ゴシック JP Heavy"
 

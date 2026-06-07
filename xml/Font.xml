@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <fonts>
-	<fontset id="Default" idloc="32000">
+	<fontset id="Default" idloc="31616">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>
@@ -302,7 +302,7 @@
 			<size>26</size>
 		</font>
 	</fontset>
-	<fontset id="SHSJPExtraLight" idloc="32001">
+	<fontset id="SHSJPExtraLight" idloc="31617">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>
@@ -458,7 +458,7 @@
 			<size>26</size>
 		</font>
 	</fontset>
-	<fontset id="SHSJPNormal" idloc="32002">
+	<fontset id="SHSJPNormal" idloc="31618">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>
@@ -614,7 +614,7 @@
 			<size>26</size>
 		</font>
 	</fontset>
-	<fontset id="SHSJPRegular" idloc="32003">
+	<fontset id="SHSJPRegular" idloc="31619">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>
@@ -770,7 +770,7 @@
 			<size>26</size>
 		</font>
 	</fontset>
-	<fontset id="SHSJPMedium" idloc="32004">
+	<fontset id="SHSJPMedium" idloc="31620">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>
@@ -926,7 +926,7 @@
 			<size>26</size>
 		</font>
 	</fontset>
-	<fontset id="SHSJPBold" idloc="32005">
+	<fontset id="SHSJPBold" idloc="31621">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>
@@ -1082,7 +1082,7 @@
 			<size>26</size>
 		</font>
 	</fontset>
-	<fontset id="SHSJPHeavy" idloc="32006">
+	<fontset id="SHSJPHeavy" idloc="31622">
 		<!-- Normal Fonts -->
 		<font>
 			<name>font10</name>

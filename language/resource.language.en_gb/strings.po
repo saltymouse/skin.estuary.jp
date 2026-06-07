@@ -1004,3 +1004,32 @@ msgstr ""
 msgctxt "#31615"
 msgid "Subtitle language"
 msgstr ""
+
+#. Source Han Sans JP font weight variants (skin.estuary.jp)
+msgctxt "#31616"
+msgid "Source Han Sans JP Light"
+msgstr ""
+
+msgctxt "#31617"
+msgid "Source Han Sans JP ExtraLight"
+msgstr ""
+
+msgctxt "#31618"
+msgid "Source Han Sans JP Normal"
+msgstr ""
+
+msgctxt "#31619"
+msgid "Source Han Sans JP Regular"
+msgstr ""
+
+msgctxt "#31620"
+msgid "Source Han Sans JP Medium"
+msgstr ""
+
+msgctxt "#31621"
+msgid "Source Han Sans JP Bold"
+msgstr ""
+
+msgctxt "#31622"
+msgid "Source Han Sans JP Heavy"
+msgstr ""
