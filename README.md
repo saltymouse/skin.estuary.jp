@@ -42,28 +42,23 @@ This fork tracks Kodi's built-in [Estuary skin](https://github.com/xbmc/xbmc/tre
 | `language/resource.language.en_gb/strings.po` | 7 font name strings added (#31616–#31622) |
 | `language/resource.language.ja_jp/strings.po` | Japanese translations for those 7 strings |
 | `addon.xml` | `id`, `version`, `name`, `provider-name` changed for this fork |
+| `fonts/SourceHanSansJP-*.ttf` | `head` bounding box clamped by `tools/fix_font_bbox.py` (otherwise Kodi draws text too low and it overlaps) |
 
 **Skin string ID rule:** all skin-specific strings must use IDs in the range **31000–31999**. Kodi's `IsSkinStringId()` hard-codes this range; anything outside it is looked up in Kodi's core strings instead of the skin's language files and will render blank.
 
 ### Syncing to a new Kodi release
 
+Last synced to **`22.0rc2-Piers`** (xbmc `d686683a55`). Upstream history isn't shared with this repo, so apply upstream's diff from the last synced tag to the new one, from a local clone of [xbmc](https://github.com/xbmc/xbmc):
+
 ```bash
-# One-time setup: add upstream Estuary as a remote
-git remote add upstream-estuary https://github.com/xbmc/xbmc.git
-git fetch upstream-estuary --no-tags
-
-# When a new Kodi version ships, pull just the Estuary subtree
-git fetch upstream-estuary
-git checkout main
-
-# Merge upstream Estuary changes (addons/skin.estuary/ subtree only)
-git merge -s subtree upstream-estuary/master --allow-unrelated-histories \
-  --subtree=addons/skin.estuary
+git -C ../xbmc fetch origin tag <new-tag> --no-tags
+git -C ../xbmc diff --binary 22.0rc2-Piers <new-tag> --relative=addons/skin.estuary > estuary.patch
+git apply --index -3 estuary.patch   # conflicts only where upstream touched a JP-modified file
 ```
 
-> **Tip:** If the subtree merge is too noisy, `git diff upstream-estuary/master:addons/skin.estuary/xml/ xml/` shows exactly what changed upstream. Manually apply anything relevant and commit it.
+Then update the "Last synced" tag above. Pick a tag whose `xbmc.gui` version your Kodi provides: Estuary on master can require a newer one than the latest release.
 
-After merging:
+After syncing:
 1. Check if upstream bumped the `xbmc.gui` version in its `addon.xml` — update `<import addon="xbmc.gui" version="..."/>` if needed, keeping it at the **lowest** version that covers required features so the skin works on the current and previous Kodi release.
 2. Run a quick smoke-test: install the skin in Kodi, open **Settings → Interface → Skin → Fonts**, confirm all 8 font entries have labels.
 
