@@ -42,6 +42,7 @@ This fork tracks Kodi's built-in [Estuary skin](https://github.com/xbmc/xbmc/tre
 | `language/resource.language.en_gb/strings.po` | 7 font name strings added (#31616–#31622) |
 | `language/resource.language.ja_jp/strings.po` | Japanese translations for those 7 strings |
 | `addon.xml` | `id`, `version`, `name`, `provider-name` changed for this fork |
+| `xml/Custom_1109_TopBarOverlay.xml` | End-time line under the playback clock moved down 12px (`top` 74 → 86) |
 | `fonts/SourceHanSansJP-*.ttf` | `head` bounding box clamped by `tools/fix_font_bbox.py` (otherwise Kodi draws text too low and it overlaps) |
 
 **Skin string ID rule:** all skin-specific strings must use IDs in the range **31000–31999**. Kodi's `IsSkinStringId()` hard-codes this range; anything outside it is looked up in Kodi's core strings instead of the skin's language files and will render blank.

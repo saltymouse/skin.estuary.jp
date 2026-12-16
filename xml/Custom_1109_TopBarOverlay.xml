@@ -246,7 +246,7 @@
 				</control>
 				<control type="grouplist">
 					<right>24</right>
-					<top>74</top>
+					<top>86</top> <!-- JP: upstream 74; Source Han Sans glyphs are taller, so the clock touched this line -->
 					<width>800</width>
 					<height>100</height>
 					<align>right</align>
